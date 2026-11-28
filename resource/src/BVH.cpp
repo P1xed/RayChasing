@@ -91,7 +91,7 @@ size_t rc::BVHNode::build(std::vector<BVHRef> refs, AABB box, Scene *sc) {
 
   int bestAxis = 0;
   double bestExtent = 0.;
-  double axisMin[3], axisExtent[3];
+  glm::dvec3 axisMin, axisExtent;
   rc::static_for<3>([&](auto axis) {
     double minC = +std::numeric_limits<double>::max();
     double maxC = -std::numeric_limits<double>::max();

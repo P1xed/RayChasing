@@ -92,7 +92,7 @@ void Scene::buildBVH() {
 
 void Scene::intersectBVH(const Ray &r, HitInfo *h) const {
 
-  double t;
+  double t = 0;
   if (!BVHNodes_[0].box_.intersect(r, h->tMin_, h->tMax_, &t))
     return;
 

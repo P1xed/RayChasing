@@ -25,12 +25,13 @@ cmake -S . -B build && cmake --build build/ && ./build/rc
   - [x] implement tagged index for multi-primitive intersect(to optimize maybe?)
   - [ ] use .bin file for better storing
   - [ ] multiple type primitive(need optimization by template)
-  - [ ] hot loop need optimization
+  - [ ] hot loop requires optimization
+  - [ ] texture support
   - [ ] BVH optimization
     - [x] SBVH
-    - [ ] bin split
+    - [x] bin split
     - [ ] mini-tree
-    - [ ] export BVH build method to main.cpp(can select performance later)
+    - [ ] export BVH build method to main.cpp(to select performance later)
 - [ ] make sure cross platform
 
 ## Final Goal
