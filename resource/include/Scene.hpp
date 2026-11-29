@@ -24,6 +24,7 @@ public:
   explicit Scene(const std::filesystem::path &jsonPath);
   void buildBVH();
   void intersectBVH(const Ray &r, HitInfo *h) const;
+  void loadTexture() const;
 
 private:
   void loadPrimitives(const nlohmann::json &j);
@@ -47,4 +48,5 @@ private:
  *    }
  *  }
  *```
+ *then store then for objects to use
  */
