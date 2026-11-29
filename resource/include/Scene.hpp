@@ -30,3 +30,21 @@ private:
 };
 
 } // namespace rc
+
+/*
+ * TODO:
+ * implement to be able to parse this shit later:
+ *
+ * ```json
+ *  {
+ *    "primitives": {
+ *      "spheres":        { "file": "geometry/spheres.bin", "count": 1000 },
+ *      "triangles":      { "file": "geometry/tris.bin",    "count": 1024 },
+ *      "flat_triangles": { "file": "geometry/flat.bin",    "count": 356 }
+ *    },
+ *    "textures": {
+ *      "wood": "textures/wood.png"
+ *    }
+ *  }
+ *```
+ */
